@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://www.altorioimoveis.com.br/sitemap.xml

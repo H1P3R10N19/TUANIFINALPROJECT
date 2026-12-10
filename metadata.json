@@ -1,0 +1,6 @@
+{
+  "name": "Alto Rio Imóveis",
+  "description": "Imobiliária boutique na Barra da Tijuca, Rio de Janeiro. Curadoria de imóveis de alto padrão, coberturas, casas e oportunidades off-market.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

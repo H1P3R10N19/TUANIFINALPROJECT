@@ -1,0 +1,4 @@
+Coloque aqui os arquivos WOFF2 licenciados da fonte Ofelia Display:
+- OfeliaDisplay-Light.woff2
+- OfeliaDisplay-Regular.woff2
+- OfeliaDisplay-Bold.woff2

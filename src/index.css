@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Ofelia Display";
+  src: url("/fonts/ofelia/OfeliaDisplay-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ofelia Display";
+  src: url("/fonts/ofelia/OfeliaDisplay-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ofelia Display";
+  src: url("/fonts/ofelia/OfeliaDisplay-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Ofelia Display";
+  src: url("/fonts/ofelia/OfeliaDisplay-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/jost/jost-300.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/jost/jost-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/jost/jost-500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/jost/jost-600.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Jost";
+  src: url("/fonts/jost/jost-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --vinho: #521A2B;
+  --caramelo: #ECB57D;
+  --marfim: #F0EDE4;
+
+  --vinho-escuro: #3A111E;
+  --vinho-suave: #7A3447;
+  --areia: #E4D6C6;
+  --branco: #FFFFFF;
+  --grafite: #2A1F22;
+  --cinza-texto: #6B5E61;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Ofelia Display", "Jost", sans-serif;
+  background-color: var(--marfim);
+  color: var(--grafite);
+}
+
+body {
+  font-family: "Ofelia Display", "Jost", sans-serif;
+  background-color: var(--marfim);
+  color: var(--grafite);
+  overflow-x: hidden;
+}
+
+.font-brand {
+  font-family: "Ofelia Display", "Jost", sans-serif;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes heroBreath {
+  0%, 100% {
+    transform: scale(1.04);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.hero-mobile-breath {
+  animation: heroBreath 18s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .hero-mobile-breath {
+    animation: none !important;
+  }
+  .reveal-on-scroll {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--caramelo);
+  outline-offset: 2px;
+}
